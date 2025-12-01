@@ -1,0 +1,150 @@
+:root {
+  /* Variables de color para cambiar el diseño fácilmente */
+  --primary: #2563eb;       /* Azul */
+  --secondary: #1e293b;     /* Gris oscuro */
+  --bg: #f8fafc;           /* Fondo gris muy claro */
+  --text: #0f172a;         /* Texto casi negro */
+}
+
+body {
+  margin: 0;
+  font-family: 'Segoe UI', system-ui, sans-serif;
+  background-color: var(--bg);
+  color: var(--text);
+}
+
+/* --- ESTILOS BEM (Requisito de tu rúbrica) --- */
+
+/* 1. BLOQUE: Navbar (Barra de navegación) */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1rem 2rem;
+  background-color: var(--secondary);
+  color: white;
+  box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1);
+}
+
+.navbar__logo {
+  font-size: 1.5rem;
+  font-weight: 800; /* Letra gruesa */
+  text-decoration: none;
+  color: white;
+}
+
+.navbar__links {
+  display: flex;
+  gap: 20px;
+}
+
+.navbar__link {
+  text-decoration: none;
+  color: #94a3b8; /* Gris claro */
+  font-weight: 500;
+  transition: color 0.3s;
+}
+
+/* Modificador: Cuando pasas el mouse por encima */
+.navbar__link:hover {
+  color: white;
+}
+
+/* 2. BLOQUE: Product Card (Tarjeta de producto) */
+.product-card {
+  background: white;
+  border-radius: 10px;
+  overflow: hidden; /* Para que la imagen no se salga de las esquinas */
+  box-shadow: 0 1px 3px rgba(0,0,0,0.1);
+  border: 1px solid #e2e8f0;
+  display: flex;
+  flex-direction: column;
+  transition: transform 0.2s;
+}
+
+/* Efecto al pasar el mouse */
+.product-card:hover {
+  transform: translateY(-5px); /* Se levanta un poco */
+  box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1);
+}
+
+.product-card__image {
+  width: 100%;
+  height: 200px;
+  object-fit: cover; /* La imagen se adapta sin deformarse */
+}
+
+.product-card__content {
+  padding: 1.5rem;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  flex-grow: 1;
+}
+
+.product-card__title {
+  font-size: 1.2rem;
+  margin: 0;
+  font-weight: 700;
+}
+
+.product-card__price {
+  font-size: 1.5rem;
+  font-weight: 800;
+  color: var(--primary);
+  margin: 0;
+}
+
+/* 3. BLOQUE: Botones */
+.button {
+  padding: 10px 20px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: 600;
+  text-align: center;
+  text-decoration: none;
+  display: inline-block;
+  font-size: 0.9rem;
+}
+
+/* Modificador: Botón primario (Azul) */
+.button--primary {
+  background-color: var(--primary);
+  color: white;
+  width: 100%; /* Ocupa todo el ancho disponible */
+}
+
+/* Modificador: Botón secundario (Gris) */
+.button--secondary {
+  background-color: #e2e8f0;
+  color: var(--secondary);
+}
+
+/* --- LAYOUT GENERAL --- */
+.container {
+  max-width: 1200px;
+  margin: 0 auto; /* Centrar en la pantalla */
+  padding: 2rem;
+}
+
+.grid {
+  display: grid;
+  /* Esto hace que sea responsive automáticamente */
+  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+  gap: 2rem;
+}
+
+.search-bar {
+  width: 100%;
+  padding: 15px;
+  margin-bottom: 2rem;
+  border: 2px solid #e2e8f0;
+  border-radius: 8px;
+  font-size: 1.1rem;
+  outline: none;
+}
+
+.search-bar:focus {
+  border-color: var(--primary);
+}
