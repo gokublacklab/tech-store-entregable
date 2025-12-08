@@ -14,12 +14,12 @@ function App() {
     <BrowserRouter>
       <Navbar cartCount={totalItems} />
       <Routes>
-        {/* Pasamos la función para comprar */}
+        {/* La función para comprar */}
         <Route path="/" element={<Catalog addToCart={addToCart} />} />
         
         <Route path="/producto/:id" element={<ProductPage addToCart={addToCart} />} />
         
-        {/* IMPORTANTE: Pasamos "cart" y "total" para que se vean */}
+        {/* IMPORTANTE: Pasar "cart" y "total" para que se vean */}
         <Route path="/carrito" element={<CartPage cart={cart} total={total} clearCart={clearCart} />} />
       </Routes>
     </BrowserRouter>

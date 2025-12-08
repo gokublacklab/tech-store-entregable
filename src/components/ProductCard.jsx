@@ -13,7 +13,7 @@ const ProductCard = ({ product, addToCart }) => {
           Ver Detalle
         </Link>
         
-        {/* Tema 5: Manejo de eventos onClick */}
+        {/* Tema 5: Manejo de eventos*/}
         <button 
           onClick={() => addToCart(product)} 
           className="button button--primary"

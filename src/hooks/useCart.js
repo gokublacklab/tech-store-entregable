@@ -11,7 +11,7 @@ export const useCart = () => {
     }, [cart]);
 
     const addToCart = (product) => {
-        // --- AQUÍ ESTÁ EL MENSAJE QUE PEDISTE ---
+        // --- MENSAJE DE AVISO ---
         alert("¡Se agregó un producto al carrito!"); 
         // ----------------------------------------
 

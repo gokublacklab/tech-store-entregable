@@ -3,7 +3,7 @@ import { useState } from 'react';
 import { products } from '../data/products';
 import ProductCard from '../components/ProductCard';
 
-// IMPORTANTE: Recibimos la prop con desestructuración { }
+// IMPORTANTE: Se recibe la propiedad con desestructuración { }
 const Catalog = ({ addToCart }) => {
   const [searchTerm, setSearchTerm] = useState("");
 
@@ -26,7 +26,7 @@ const Catalog = ({ addToCart }) => {
           <ProductCard 
             key={product.id} 
             product={product} 
-            // IMPORTANTE: Pasamos la prop al nieto
+            // IMPORTANTE: Se pasa la propiedad.
             addToCart={addToCart} 
           />
         ))}
