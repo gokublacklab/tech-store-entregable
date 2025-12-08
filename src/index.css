@@ -13,7 +13,7 @@ body {
   color: var(--text);
 }
 
-/* --- ESTILOS BEM (Requisito de tu rúbrica) --- */
+/* --- ESTILOS BEM --- */
 
 /* 1. BLOQUE: Navbar (Barra de navegación) */
 .navbar {
@@ -24,6 +24,9 @@ body {
   background-color: var(--secondary);
   color: white;
   box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1);
+  position: sticky;
+  top: 0;
+  z-index: 1000;
 }
 
 .navbar__logo {
@@ -45,7 +48,7 @@ body {
   transition: color 0.3s;
 }
 
-/* Modificador: Cuando pasas el mouse por encima */
+/* Modificador: Cuando se pasa el mouse por encima */
 .navbar__link:hover {
   color: white;
 }

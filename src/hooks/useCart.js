@@ -1,6 +1,6 @@
 import { useState, useEffect } from 'react';
 
-// Este es tu Custom Hook complejo (Requisito para el 10/10)
+//  Custom Hook complejo 
 export const useCart = () => {
     // 1. Estado inicial: Intenta leer del navegador si ya hay algo guardado
     const [cart, setCart] = useState(() => {
@@ -13,7 +13,7 @@ export const useCart = () => {
         localStorage.setItem('cart', JSON.stringify(cart));
     }, [cart]);
 
-    // Función para agregar productos (evita duplicados, suma cantidad)
+    // Función para agregar productos y suma cantidad
     const addToCart = (product) => {
         setCart(prevCart => {
             const itemInCart = prevCart.find(item => item.id === product.id);
